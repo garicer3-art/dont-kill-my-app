@@ -1,4 +1,5 @@
----
+Tecno SPARC 40 pro
+
 manufacturer:
     - tecno
 
